@@ -1,3 +1,5 @@
+[🇬🇧 English](README.md) · [🇫🇷 Français](README.fr.md)
+
 MOLLI
 
 MOLLI is an R/Shiny application for the interactive exploration and integration of regulatory protein-binding data and transcriptomic differential-expression results in liver biology.
